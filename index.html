@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12th HSC Commerce Question Bank + Answers | TOP HSC NOTES</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+    body {
+      background-color: #f3f6fb;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0f295c, #1d4ed8);
+      color: #ffffff;
+      padding: 28px 16px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 26px;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 15px;
+      color: #dbeafe;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 24px auto;
+      padding: 0 16px 48px;
+    }
+
+    /* Personal Guidance Highlight Banner */
+    .guidance-banner {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 5px solid #f59e0b;
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      text-align: center;
+      color: #78350f;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    .guidance-banner strong {
+      color: #92400e;
+    }
+
+    /* Free Sample Box */
+    .sample-box {
+      background: #ffffff;
+      border: 2px dashed #1d4ed8;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    .sample-box h2 {
+      font-size: 19px;
+      color: #0f295c;
+      margin-bottom: 6px;
+    }
+    .sample-box p {
+      font-size: 14px;
+      color: #475569;
+      margin-bottom: 14px;
+    }
+    .sample-btn {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 11px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .sample-btn:hover {
+      background: #1e40af;
+    }
+
+    /* Subjects Strip */
+    .subjects-wrap {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+    .subjects-wrap h3 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+    .subject-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .pill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Pricing Grid */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      border-top: 5px solid #1d4ed8;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.featured {
+      border-top-color: #5f259f;
+      position: relative;
+    }
+    .tag {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .card h2 {
+      font-size: 20px;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .price {
+      font-size: 34px;
+      font-weight: 800;
+      color: #5f259f;
+      margin: 10px 0;
+    }
+    .price span {
+      font-size: 15px;
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-weight: 500;
+      margin-left: 6px;
+    }
+    .features {
+      list-style: none;
+      text-align: left;
+      margin: 12px 0 18px;
+      font-size: 14px;
+      color: #334155;
+    }
+    .features li {
+      padding: 5px 0;
+    }
+    .features li::before {
+      content: "✓ ";
+      color: #16a34a;
+      font-weight: bold;
+    }
+
+    select.subject-select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 14px;
+      background: #f8fafc;
+    }
+
+    .pay-btn {
+      display: block;
+      width: 100%;
+      background: #5f259f;
+      color: #ffffff;
+      padding: 13px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    .pay-btn:hover {
+      background: #4a1c7d;
+    }
+
+    .qr-box img {
+      width: 155px;
+      height: 155px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 6px;
+      background: #ffffff;
+    }
+    .qr-caption {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 6px;
+    }
+
+    /* WhatsApp Delivery Box */
+    .whatsapp-box {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 22px 18px;
+      text-align: center;
+    }
+    .whatsapp-box h3 {
+      font-size: 18px;
+      color: #065f46;
+      margin-bottom: 6px;
+    }
+    .whatsapp-box p {
+      font-size: 14px;
+      color: #047857;
+      margin-bottom: 14px;
+    }
+    .wa-btn {
+      display: inline-block;
+      background: #16a34a;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .wa-btn:hover {
+      background: #15803d;
+    }
+    .upi-copy {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #475569;
+    }
+    .copy-btn {
+      background: #e2e8f0;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      margin-left: 6px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 700px) {
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>TOP HSC NOTES</h1>
+    <p>12th HSC Commerce Board — Complete Question Banks with Full Model Answers (PDF)</p>
+  </header>
+
+  <div class="container">
+
+    <!-- PERSONAL GUIDANCE MESSAGE -->
+    <div class="guidance-banner">
+      (Agar aapka preparation abhi tak kuch bhi nahi hua hai, to aapko <strong>Zoom Session ya Google Meet</strong> ke zariye <strong>Personal Guidance</strong> bhi milega — jo aapko last-minute exam preparation mein <strong>85%+ score</strong> karne mein help karega!)
+    </div>
+
+    <!-- FREE SAMPLE SECTION -->
+    <div class="sample-box">
+      <h2>Pehle Quality Check Karein — Free Sample PDF</h2>
+      <p>Khareedne se pehle hamara free sample PDF download karke questions aur answers ka format dekhein.</p>
+      <a id="samplePdfLink" href="#" target="_blank" class="sample-btn">
+        Download Free Sample PDF
+      </a>
+    </div>
+
+    <!-- SUBJECTS LIST -->
+    <div class="subjects-wrap">
+      <h3>All 6 Subjects Covered</h3>
+      <div class="subject-pills">
+        <span class="pill">Accounts (BK)</span>
+        <span class="pill">Maths</span>
+        <span class="pill">OCM</span>
+        <span class="pill">Secretarial Practice (SP)</span>
+        <span class="pill">Economics</span>
+        <span class="pill">English</span>
+      </div>
+    </div>
+
+    <!-- PRICING CARDS -->
+    <div class="pricing-grid">
+
+      <!-- COMBO PACK (₹299) -->
+      <div class="card featured">
+        <div>
+          <span class="tag">Best Value — Save ₹295</span>
+          <h2>All 6 Subjects Combo</h2>
+          <div class="price">₹299 <span>₹594</span></div>
+          <ul class="features">
+            <li>Accounts, Maths, OCM, SP, Economics & English</li>
+            <li>Chapter-wise IMP Question Banks + Answers</li>
+            <li>Personal Guidance (Zoom / Google Meet) for 85%+ Score</li>
+            <li>Instant WhatsApp / Google Drive PDF</li>
+          </ul>
+        </div>
+        <div>
+          <a id="comboPayBtn" href="#" class="pay-btn">Pay ₹299 via PhonePe / UPI</a>
+          <div class="qr-box">
+            <img id="comboQrImg" src="" alt="₹299 UPI QR Code" />
+            <div class="qr-caption">Laptop/PC par hain? Phone se scan karein</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SINGLE SUBJECT PACK (₹99) -->
+      <div class="card">
+        <div>
+          <span class="tag" style="background:#e0f2fe; color:#0369a1;">Single Subject</span>
+          <h2>Any 1 Subject Pack</h2>
+          <div class="price">₹99</div>
+          <ul class="features">
+            <li>Apni pasand ka koi bhi 1 subject chunein</li>
+            <li>Complete Question Bank + Answers PDF</li>
+            <li>Mobile & Printable Format</li>
+            <li>Instant WhatsApp Delivery</li>
+          </ul>
+          <select id="singleSubjectSelect" class="subject-select">
+            <option value="Accounts">Subject: Accounts (BK)</option>
+            <option value="Maths">Subject: Maths</option>
+            <option value="OCM">Subject: OCM</option>
+            <option value="SP">Subject: Secretarial Practice (SP)</option>
+            <option value="Economics">Subject: Economics</option>
+            <option value="English">Subject: English</option>
+          </select>
+        </div>
+        <div>
+          <a id="singlePayBtn" href="#" class="pay-btn" style="background:#1d4ed8;">Pay ₹99 via PhonePe / UPI</a>
+          <div class="qr-box">
+            <img id="singleQrImg" src="" alt="₹99 UPI QR Code" />
+            <div class="qr-caption">Scan to pay ₹99</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- WHATSAPP SCREENSHOT & DELIVERY -->
+    <div class="whatsapp-box">
+      <h3>Step 2: Payment ke baad PDF Kaise Milega?</h3>
+      <p>UPI payment complete hote hi niche diye gaye button par click karke apna <strong>Payment Screenshot / UTR</strong> WhatsApp (<strong>9325779597</strong>) par bhej dein. Turant aapko PDF mil jayega.</p>
+      <a id="whatsappBtn" href="#" target="_blank" class="wa-btn">
+        WhatsApp par Screenshot Bhejein
+      </a>
+      <div class="upi-copy">
+        Manual UPI ID: <strong id="upiText">9325779597@ybl</strong>
+        <button class="copy-btn" onclick="copyUpi()">Copy</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // =================================================================
+    // BAAD MEIN EDIT KARNE KE LIYE SIRF YEH LINES BADLEIN:
+    // =================================================================
+    const CONFIG = {
+      UPI_ID: "9325779597@ybl",
+      PAYEE_NAME: "classes",
+      WHATSAPP_NUMBER: "919325779597",
+      GOOGLE_DRIVE_SAMPLE_LINK: "https://drive.google.com/file/d/YAHAN_APNA_LINK_DALEIN/view"
+    };
+
+    // 1. Free Sample Link Set Karein
+    document.getElementById("samplePdfLink").href = CONFIG.GOOGLE_DRIVE_SAMPLE_LINK;
+
+    // 2. Combo ₹299 UPI Link & QR
+    const comboUpi = `upi://pay?pa=${CONFIG.UPI_ID}&pn=${encodeURIComponent(CONFIG.PAYEE_NAME)}&am=299&cu=INR&tn=${encodeURIComponent("HSC 6 Subjects Combo")}`;
+    document.getElementById("comboPayBtn").href = comboUpi;
+    document.getElementById("comboQrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(comboUpi)}`;
+
+    // 3. Single Subject ₹99 UPI Link & QR (Subject change hone par auto update)
+    const subjectSelect = document.getElementById("singleSubjectSelect");
+    function updateSinglePack() {
+      const sub = subjectSelect.value;
+      const singleUpi = `upi://pay?pa=${CONFIG.UPI_ID}&pn=${encodeURIComponent(CONFIG.PAYEE_NAME)}&am=99&cu=INR&tn=${encodeURIComponent("HSC " + sub + " Pack")}`;
+      document.getElementById("singlePayBtn").href = singleUpi;
+      document.getElementById("singleQrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(singleUpi)}`;
+    }
+    subjectSelect.addEventListener("change", updateSinglePack);
+    updateSinglePack();
+
+    // 4. WhatsApp Button Link
+    const waMsg = encodeURIComponent("Hello Sir, maine 12th HSC Question Bank ka payment kar diya hai. Yeh raha mera screenshot, kripya PDF bhej dein.");
+    document.getElementById("whatsappBtn").href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${waMsg}`;
+
+    // 5. Copy UPI ID
+    document.getElementById("upiText").textContent = CONFIG.UPI_ID;
+    function copyUpi() {
+      navigator.clipboard.writeText(CONFIG.UPI_ID);
+      alert("UPI ID copy ho gayi hai: " + CONFIG.UPI_ID);
+    }
+  </script>
+
+</body>
+</html>
